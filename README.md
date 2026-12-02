@@ -1,4 +1,12 @@
-# chogangjin 🎮 게임 개발
+# 🎮chogangjin 
+
+## 🎲 게임 프로젝트
+
+| 프로젝트 | 소개 |
+| --- | --- |
+| [**EGOSIS**](https://github.com/chogangjin/EGOSIS) | 3D 액션 게임 |
+| [**WhatHappenedHappens**](https://github.com/What-Happened-Happens/GameInjae-1Q-Mini-Project) | GameInjae 1분기 팀 미니 프로젝트 |
+| [**HeroInfluence**](https://github.com/TeamNorthernSky/HeroInfluence) | 게임인재원 졸업 프로젝트 |
 
 **Unity 게임 UI · 게임 진행 저장 · DirectX 11 그래픽스**
 
@@ -15,15 +23,9 @@ Unity 팀 프로젝트에서 **타이틀과 로비 UI, 게임 저장, 채팅 UI*
 
 [HeroInfluence 팀 저장소 ↗](https://github.com/TeamNorthernSky/HeroInfluence)
 
-## 🛠️ AliceRenderer
+## 🛠️ EGOSIS
 
 DirectX 11 기반 3D 게임 엔진입니다. 엔진의 전체 구조에서 시작해 한 프레임의 업데이트와 렌더링 흐름을 따라갈 수 있습니다.
 
 [엔진 저장소 ↗](https://github.com/chogangjin/4Q_AliceRenderer) · [엔진 구조도](https://github.com/user-attachments/assets/53ca1e2a-85f8-4628-a621-f424545b0f2c) · [렌더링 루프](https://github.com/user-attachments/assets/e5f5ae3b-c6a7-48cf-91e0-8e646f85a70a)
 
-## 🎲 게임 프로젝트
-
-| 프로젝트 | 소개 |
-| --- | --- |
-| [**EGOSIS**](https://github.com/chogangjin/EGOSIS) | 3D 액션 게임 |
-| [**WhatHappenedHappens**](https://github.com/What-Happened-Happens/GameInjae-1Q-Mini-Project) | GameInjae 1분기 팀 미니 프로젝트 |
